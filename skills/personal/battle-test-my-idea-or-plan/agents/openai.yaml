@@ -1,0 +1,4 @@
+interface:
+  display_name: "Battle-Test My Idea or Plan"
+  short_description: "Stress-test financial and resource feasibility"
+  default_prompt: "Use $battle-test-my-idea-or-plan to assess my plan, compare its requirements with my available resources, and recommend practical next steps."
